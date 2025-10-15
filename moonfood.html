@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOONFOOD — ЧЁРНАЯ КУХНЯ ГАЛАКТИЧЕСКИХ АРБИТРАЖНИКОВ📜 ЛОP ЗАВЕДЕНИЯ
+В 2137 году беглый разработчик Доктор Ругпул основал MooNFooD — первый ресторан для:
+Скамеров, прячущихся от SEC (Space Exchange Commission)
+Темщиков, сливающих инсайды за еду
+Арбитражников, ищущих "недооценённые" блюда
+Локация меняется после каждого "слива". Текущие координаты — в NFT "Trust Me Bro".</title>
+    <style>
+        :root {
+            --neon-green: #39ff14;
+            --deep-space: #0a0a1f;
+            --scam-purple: #8a2be2;
+            --rug-red: #ff073a;
+            --cyber-yellow: #ffff00;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: var(--deep-space);
+            color: var(--neon-green);
+            font-family: 'Courier New', monospace;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Glitch эффекты */
+        .glitch-text {
+            text-shadow: 2px 2px 0px var(--rug-red),
+                        -2px -2px 0px var(--scam-purple);
+            animation: glitch 3s infinite;
+        }
+        
+        @keyframes glitch {
+            0% { text-shadow: 2px 2px 0px var(--rug-red), -2px -2px 0px var(--scam-purple); }
+            50% { text-shadow: -2px -2px 0px var(--rug-red), 2px 2px 0px var(--scam-purple); }
+            100% { text-shadow: 2px 2px 0px var(--rug-red), -2px -2px 0px var(--scam-purple); }
+        }
+        
+        /* Хедер */
+        header {
+            border-bottom: 3px dashed var(--neon-green);
+            padding: 20px 0;
+            background: rgba(10, 10, 31, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+        
+        nav a {
+            color: var(--neon-green);
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+            border: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            border: 1px solid var(--neon-green);
+            background: rgba(57, 255, 20, 0.1);
+        }
+        
+        /* Герой секция */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(45deg, var(--deep-space), var(--scam-purple));
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '🌌';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0.1;
+            font-size: 40em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .hero h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .hero p {
+            font-size: 1.5em;
+            color: var(--cyber-yellow);
+            position: relative;
+        }
+        
+        /* Меню категории */
+        .categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 40px 0;
+        }
+        
+        .category-btn {
+            background: transparent;
+            color: var(--neon-green);
+            border: 2px solid var(--neon-green);
+            padding: 12px 24px;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+        }
+        
+        .category-btn:hover,
+        .category-btn.active {
+            background: var(--neon-green);
+            color: var(--deep-space);
+        }
+        
+        /* Карточки меню */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .menu-item {
+            border: 2px solid var(--neon-green);
+            border-radius: 10px;
+            padding: 25px;
+            background: rgba(57, 255, 20, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(57, 255, 20, 0.2);
+        }
+        
+        .menu-item h3 {
+            color: var(--cyber-yellow);
+            margin-bottom: 10px;
+            font-size: 1.4em;
+        }
+        
+        .price {
+            color: var(--rug-red);
+            font-size: 1.3em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        .composition {
+            color: var(--scam-purple);
+            margin: 15px 0;
+            font-style: italic;
+        }
+        
+        details {
+            margin: 15px 0;
+            border: 1px solid var(--scam-purple);
+            padding: 15px;
+            border-radius: 5px;
+        }
+        
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: var(--neon-green);
+        }
+        
+        .review {
+            font-style: italic;
+            color: var(--cyber-yellow);
+            margin-top: 10px;
+        }
+        
+        .author {
+            color: var(--scam-purple);
+            text-align: right;
+            font-size: 0.9em;
+        }
+        
+        .order-btn {
+            background: var(--rug-red);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            font-size: 1.1em;
+            width: 100%;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .order-btn:hover {
+            background: #ff3850;
+            transform: scale(1.05);
+        }
+        
+        /* Акции */
+        .promotions {
+            background: var(--scam-purple);
+            padding: 60px 0;
+            margin: 60px 0;
+        }
+        
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .promo-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid var(--neon-green);
+        }
+        
+        .promo-card h3 {
+            color: var(--cyber-yellow);
+            margin-bottom: 15px;
+        }
+        
+        /* Контакты */
+        .contacts-section {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .social-link {
+            display: inline-block;
+            padding: 12px 20px;
+            background: transparent;
+            color: var(--neon-green);
+            border: 2px solid var(--neon-green);
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .social-link:hover {
+            background: var(--neon-green);
+            color: var(--deep-space);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(57, 255, 20, 0.3);
+        }
+        
+        .contact-info {
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+        
+        .contact-info a {
+            text-decoration: none;
+            border-bottom: 1px dashed var(--neon-green);
+        }
+        
+        .contact-info a:hover {
+            color: var(--cyber-yellow);
+            border-bottom: 1px solid var(--cyber-yellow);
+        }
+        
+        /* Футер */
+        footer {
+            border-top: 3px dashed var(--rug-red);
+            padding: 50px 0 30px;
+            text-align: center;
+        }
+        
+        .footer-content {
+            margin-bottom: 30px;
+        }
+        
+        .big-order-btn {
+            background: linear-gradient(45deg, var(--rug-red), var(--scam-purple));
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            font-size: 1.5em;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            margin: 30px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .big-order-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(255, 7, 58, 0.5);
+        }
+        
+        .warning {
+            color: var(--rug-red);
+            font-size: 0.9em;
+            margin-top: 20px;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav {
+                margin-top: 20px;
+            }
+            
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            
+            .hero h2 {
+                font-size: 2em;
+            }
+            
+            .hero p {
+                font-size: 1.2em;
+            }
+            
+            .social-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .social-link {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Хедер -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo glitch-text">🌑 MooN_FooD 🚀</div>
+                <nav>
+                    <a href="#menu">📜 МЕНЮ</a>
+                    <a href="#promotions">🎯 АКЦИИ</a>
+                    <a href="#contacts">📞 КОНТАКТЫ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="glitch-text">ЧЁРНАЯ КУХНЯ ГАЛАКТИЧЕСКИХ ТЕМЩИКОВ</h2>
+            <p>"Где каждый ингредиент — это exit liquidity"</p>
+            <p>📜 ЛОР ЗАВЕДЕНИЯ
+В 2137 году беглый разработчик Доктор Ругпул основал MooNFooD — первый ресторан для:
+Скамеров, прячущихся от SIS (Serviciul de Informații și Securitate
+al Republicii Moldova)
+Темщиков, сливающих инсайды за еду
+Арбитражников, ищущих "недооценённые" блюда
+Локация меняется после каждого "слива". Текущие координаты — в NFT "Trust Me Bro".<p>
+<p style="margin-top: 20px; font-size: 1.2em; color: var(--neon-green);">
+                "Нас нельзя найти, но можно потерять всё"
+         <p>Все цены указаны в GNC(Galactic Nano Credits). 1 GNC=1 Рубль ПМР<p>
+         <p style="margin-top: 20px; left-size: 1.2em; color: var(--neon-red);">
+            </p>
+        </div>
+    </section>
+
+    <!-- Основное меню -->
+    <section id="menu" class="container">
+        <h2 style="text-align: center; margin: 60px 0 30px;" class="glitch-text">🌯 SCAM-МЕНЮ 2154</h2>
+        
+        <!-- Навигация по категориям -->
+        <div class="categories">
+            <button class="category-btn active" data-category="shaurma">🌯 Шаурма</button>
+            <button class="category-btn" data-category="hotdogs">🌭 Хот-доги</button>
+            <button class="category-btn" data-category="burgers">🍔 Бургеры</button>
+            <button class="category-btn" data-category="fries">🍟 Фритюр</button>
+            <button class="category-btn" data-category="drinks">☕ Напитки</button>
+            <button class="category-btn" data-category="addons">🧂 Добавки</button>
+            <button class="category-btn" data-category="tea">🍵 ЧАЙНЫЕ ПУЛЫ</button>          
+            <button class="category-btn" data-category="plates">🛸 Тарелки</button>
+            <button class="category-btn" data-category="Atea">✨LIMITED EDITION SCAMS</button>         
+          </div>
+
+        <!-- Контейнер для блюд -->
+        <div id="menu-items" class="menu-grid">
+            <!-- JavaScript заполнит этот раздел -->
+        </div>
+    </section>
+
+    <!-- Акции -->
+    <section id="promotions" class="promotions">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;" class="glitch-text">🚀 SCAM-АКЦИИ</h2>
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <h3>🎯 "ПРИВЕДИ ЛОХМАТОГО"</h3>
+                    <p>Получи +10% на свою GNC карту</p>
+                </div>
+                <div class="promo-card">
+                    <h3>📈 "FOMO-БОНУС"</h3>
+                    <p>Раз в 180 дней все GNC с карты исчезают</p>
+                </div>
+                <div class="promo-card">
+                    <h3>🎁 "АИРДРОП-СЮРПРИЗ"</h3>
+                    <p>При балансе в 500 GNC дроп NFT "кофе" каждый день</p>
+                </div>
+                    <div class="promo-card">
+                    <h3>👨‍💻 "Стартовый Прогрев"</h3>
+                    <p>В определённые часы пополнение на GNC карту х1,5 если админ не провтыкал</p>
+
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="container">
+        <div class="contacts-section">
+            <h3 class="glitch-text">📡 КОНТАКТЫ ДЛЯ FOMO</h3>
+            
+            <div class="social-links">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/moon_food_pmr/" target="_blank" class="social-link">
+                    📷 INSTAGRAM
+                </a>
+                
+                <!-- Telegram -->
+                <a href="https://t.me/MooN_FooD_PMR" target="_blank" class="social-link">
+                    ✈️ TELEGRAM
+                </a>
+                
+                <!-- WhatsApp -->
+                <a href="https://wa.me/37377536999" target="_blank" class="social-link">
+                    💬 WHATSAPP
+                </a>
+            </div>
+            
+            <div class="contact-info">
+                <p>📞 Телефон: <a href="tel:+37377536999" style="color: var(--neon-green);">+373 775 36999</a></p>
+                <p>📍 Адрес: <span style="color: var(--cyber-yellow);">с. Парканы, Тираспольское шоссе 26а</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="glitch-text">MOONFOOD — ГДЕ ДАЖЕ СОУС ИМЕЕТ ТЁМНОЕ ПРОШЛОЕ</h3>
+                <p style="margin: 20px 0; color: var(--scam-purple);">
+                    📍 Адрес: с. Парканы, Тираспольское шоссе 26а<br>
+                    📞 Телефон: +373 775 36999<br>
+                    ⏰ Время работы: Когда газовые fees низкие
+                </p>
+            </div>
+            
+            <button id="big-order-btn" class="big-order-btn">
+                🚀 СДЕЛАТЬ ЗАКАЗ (НА СВОЙ СТРАХ И РИСК)
+            </button>
+            
+            <p class="warning">
+                ⚠️ ВНИМАНИЕ! Заказ может быть отменен в любой момент без объяснения причин.<br>
+                Деньги не возвращаются. Вы соглашаетесь с тем, что можете получить пустую тарелку с NFT.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // ПОЛНЫЕ ДАННЫЕ МЕНЮ
+        const menuData = {
+            shaurma: [
+                {
+                    name: "🌯 БАЗОВЫЙ ПАКЕТ",
+                    price: "53 GNC",
+                    composition: "Капуста, кислые огурцы, помидоры, мясо, фирменный соус",
+                    legend: "Первый и самый честный скам. В 2141 году проект «BaseWrap» собрал $1.5 млн на «децентрализованную шаурму», но после 2000 продаж команда заявила: «Мы не шеф-повара, мы — технари», и слила ликвидность.",
+                    review: "Напоминает мой первый вход в крипту — простой, дешёвый и с привкусом наивности. 10/10!",
+                    author: "NoobMaster69"
+                },
+                {
+                    name: "🚀 АПГРЕЙД V2",
+                    price: "68 GNC",
+                    composition: "Всё то же самое, только больше",
+                    legend: "Команда «BaseWrap» вернулась в 2143 с белой бумагой и громким заявлением: «V2 решает все проблемы V1». Цена выросла в 10 раз, а через неделю контракт был заблокирован навсегда.",
+                    review: "Больше — не значит лучше. Но хотя бы в этот раз в лаваше было мясо, а не NFT-изображение мяса!",
+                    author: "V1Survivor"
+                },
+                {
+                    name: "🌀 ГАВАЙСКИЙ ПОНЗИ",
+                    price: "68 GNC",
+                    composition: "Сыр моцарелла, помидор, ананас, мясо, фирменный соус",
+                    legend: "«Pineapple Finance» обещал 888% APY за стейкинг тропических фруктов. Через 88 дней APY упал до 0%, а основатели начали новую жизнь на частном острове.",
+                    review: "Сочетание сыра и ананаса такое же противоречивое, как мои чувства к создателям Pineapple Finance!",
+                    author: "TropicalFool"
+                },
+                {
+                    name: "🍍 ТРОПИЧЕСКИЙ АПГРЕЙД",
+                    price: "80 GNC",
+                    composition: "Всё то же, только больше",
+                    legend: "После краха «Pineapple Finance» анонимы запустили форк «Pineapple Finance V2», скопировав код и добавив в контракт нестираемую комиссию 20% на вывод.",
+                    review: "Больше ананасов — больше слёз. Но я не могу остановиться!",
+                    author: "PonziLover"
+                },
+                {
+                    name: "🥓 ЗОЛОТОЙ СКАМ",
+                    price: "100 GNC",
+                    composition: "Картошка фри, сыр, помидоры, жареный бекон, фирменный соус",
+                    legend: "Вдохновлено историей BaconChain, чей CEO утверждал, что бекон 'майнится' на Proof-of-Meat алгоритме. После сбора $50 млн GNC он заявил, что 'свиньи сбежали с фермы', и растворился в глубоком космосе.",
+                    review: "После этого блюда я действительно почувствовал, как перемещаюсь в другое измерение! Правда, это была скорая помощь",
+                    author: "ClubGoer"
+                },
+                {
+                    name: "💎 ЭЛИТНЫЙ ОТЖИМ",
+                    price: "65 GNC",
+                    composition: "Сыр сулугуни, помидоры, фирменный соус",
+                    legend: "«Cheese DAO» собирала средства на создание сырной биржи, но все средства ушли на «исследование сырных протоколов» — то есть на ужины в мишленовских ресторанах.",
+                    review: "Сыр такой же элитный и тягучий, как оправдания основателей DAO!",
+                    author: "CheeseWhale"
+                }
+            ],
+
+            hotdogs: [
+                {
+                    name: "🌯 ЛАВАШ-ЛАУНЧПЭД",
+                    price: "45 GNC",
+                    composition: "Лаваш, сосиска, капуста, кислый огурец, помидор, соус фирменный",
+                    legend: "В 2153 году проект 'WrapLaunchpad' провёл IDO с громким заявлением: 'Первый хот-дог с капустой, выращенной на NFT-гидропонике!' После сбора $2 млн выяснилось, что 'капуста' — это просто скриншоты из сельскохозяйственного симулятора.",
+                    review: "Капуста такая же хрустящая, как мои нервы во время того пресейла! Кислый огурец напоминает вкус упущенной прибыли!",
+                    author: "VeggieInvestor"
+                },
+                {
+                    name: "👶 НАЧАЛЬНЫЙ СЛИВ",
+                    price: "38 GNC",
+                    composition: "Булка, капуста, сосиска, фирменный соус, криспи лук",
+                    legend: "«BabyDogeSausage» — первый хот-дог, продававшийся через Initial Farm Offering. Инвесторы получали «sausage tokens», которые должны были вырасти после листинга. Листинга не было.",
+                    review: "Лук такой же хрустящий, как мои мечты о листинге на Binance!",
+                    author: "DogeFather"
+                },
+                {
+                    name: "🏝️ ПЛЯЖНЫЙ КИДОК",
+                    price: "51 GNC",
+                    composition: "Булка, карамелизированный лук, сосиска, фирменный соус, ананасы, кокосовая посыпка",
+                    legend: "Проект «BeachDog» обещал доставку хот-догов на любом пляже галактики через дроны. Дроны с хот-догами до сих пор летают где-то возле Юпитера.",
+                    review: "Кокосовая стружка на вкус как песок, который сыпался из моих шорт после того скама!",
+                    author: "BeachBum"
+                },
+                {
+                    name: "💸 БЕЛЬГИЙСКИЙ АРБИТРАЖ",
+                    price: "51 GNC",
+                    composition: "Булка, картошка фри, сосиска, фирменный соус, кислый огурец",
+                    legend: "«BelgianArb» предлагал арбитраж между картофельными фьючерсами и реальной картошкой. Разработчики забыли добавить логику вывода прибыли.",
+                    review: "Картошка фри и кислый огурец — идеальная метафора моих арбитражных сделок!",
+                    author: "SwapMaster"
+                },
+                {
+                    name: "🔥 ТЕХАССКИЙ РАЗВОЗ",
+                    price: "51 GNC",
+                    composition: "Булка, бекон, обжаренный с луком в BBQ соусе, сосиска, соус BBQ",
+                    legend: "«TexasRug» — первый в истории барбекю-пул, где можно было стейкать мясо. После «внезапного пожара» весь стейкинг-пул сгорел.",
+                    review: "Бекон такой же дымный и подгоревший, как мои активы после того инцидента!",
+                    author: "GrillCrypto"
+                }
+            ],
+
+              
+            burgers: [
+                {
+                    name: "🍔 БАЗОВЫЙ РАЗВОД",
+                    price: "70 GNC",
+                    composition: "Булка, фирменный соус, котлета из 100% говядины, лук, помидор, кислый огурец",
+                    legend: "«BaseBurger» собирал предзаказы через смарт-контракты. После 10,000 предзаказов контракт самоуничтожился с сообщением «Спасибо за ликвидность».",
+                    review: "Наконец-то бургер, который можно потрогать! В отличие от того NFT-бургера, который я купил в 2145-м",
+                    author: "BurgerFan"
+                },
+                {
+                    name: "🧀 СЫРНАЯ АФЕРА",
+                    price: "80 GNC",
+                    composition: "Всё то же самое + сыр на котлете",
+                    legend: "«CheeseGate» — форк «BaseBurger» с добавлением «сырного протокола». Сыр плавился только при определённых условиях, которые никогда не выполнялись.",
+                    review: "Сыр не плавился, как и цена токена CGATE! Но хотя бы вкусно",
+                    author: "CheeseLover"
+                },
+                {
+                    name: "🐥 ЛЁГКИЙ КИДОК",
+                    price: "60 GNC",
+                    composition: "Булка, соус фирменный, стейк из куриного бедра, лук, помидор, огурец кислый",
+                    legend: "«ChickenSwap» обещал «невероятно сочные» доходы от ферминга куриных токенов. Курс упал быстрее, чем пережаривается курица.",
+                    review: "Курица сочная, в отличие от тех 'доходов', что обещал ChickenSwap!",
+                    author: "PoultryFarmer"
+                },
+                {
+                    name: "🏝️ КАРИБСКИЙ СКАМ",
+                    price: "100 GNC",
+                    composition: "Булка, соус фирменный, котлета, ананас, сыр, бекон, помидор, огурец, лук",
+                    legend: "«CaribbeanCryptoResort» продавал NFT виртуальных вилл и обещал ежедневные бургеры. Бургеры были только на картинках.",
+                    review: "Ананас такой же сладкий и коварный, как обещания основателей курорта!",
+                    author: "ResortOwner"
+                },
+                {
+                    name: "💣 ХЕРАСЕ РАЗРЫВ",
+                    price: "180 GNC",
+                    composition: "Булка, соус, котлета с сыром (3 шт), бекон, овощи",
+                    legend: "Вдохновлен историкой «HerasExploit», когда хакер нашёл уязвимость в смарт-контракте и за один блок увеличил эмиссию в 1000 раз.",
+                    review: "Три котлеты — это как три волны дампа моего портфеля! Болезненно, но сытно",
+                    author: "ExploitHunter"
+                }
+            ],
+
+            fries: [
+                {
+                    name: "🍗 КРЫЛЬЯ МОШЕННИКА",
+                    price: "80 GNC",
+                    composition: "Жареные крылья с соусом на выбор",
+                    legend: "В 2148 году проект ChickenFly обещал доставку куриных крыльев дронами по всей галактике. После сбора $5 млн на 'разработку орнитоптерных технологий' основатели заявили, что 'курицы не желают летать по физическим законам'.",
+                    review: "Крылья такие же хрустящие снаружи и мягкие внутри, как обещания основателей ChickenFly! Соус напоминает тот FUD, что лили в чате перед дампом.",
+                    author: "PoultryPunk"
+                },
+                {
+                    name: "🥔 ХРУСТЯЩИЙ ДАМП",
+                    price: "35 GNC",
+                    composition: "Картошка фри",
+                    legend: "Картофельный токен $TATER в 2149 году за 5 минут упал на 99.9% после твита Илона Маска 'I prefer sweet potatoes'. Маркет-мейкеры не успели среагировать.",
+                    review: "Звук хруста — это моя любимая ASMR-запись 'Обвал рынка 2149'. Но хотя бы эту картошку можно съесть!",
+                    author: "TaterTot"
+                },
+                {
+                    name: "🧅 КОЛЬЦА САТОШИ",
+                    price: "— GNC",
+                    composition: "Луковые кольца (фантомная позиция, их никогда нет)",
+                    legend: "Названы в честь легендарного 'лукового' блокчейна TorToin, который обещал '100% анонимность', но при первом же обновлении слил все IP-адреса пользователей.",
+                    review: "Заказываю каждый раз, хотя знаю, что их нет. Напоминает мои попытки купить биткоин в 2010 году!",
+                    author: "OnionLover"
+                },
+                {
+                    name: "🧀 ПОНЗИ-ПАЛОЧКИ",
+                    price: "80 GNC",
+                    composition: "Сырные палочки",
+                    legend: "CheeseStick Protocol в 2151 году предлагал невероятные 500% APY за стейкинг сырных токенов. Схема рухнула, когда выяснилось, что 'сыр' производится из токенизированных фотостоковых изображений.",
+                    review: "Сыр тянется так же долго, как очередь на вывод из того пула! И в итоге всё равно обрывается.",
+                    author: "CheeseWhale"
+                },
+                {
+                    name: "🐤 НАГЕТСЫ НОВИЧКА",
+                    price: "— GNC",
+                    composition: "Нагетсы",
+                    legend: "Проект NuggetFarm в 2145 году привлекал новичков простой идеей — 'майнинг куриных наггетсов'. После того как 10,000 пользователей купили 'цифровых кур', выяснилось, что наггетсы 'добываются' из замороженных полуфабрикатов 2090-х годов.",
+                    review: "На вкус как моя первая инвестиция — дешёво, сердито и слегка подозрительно. Идеально для начинающих!",
+                    author: "CryptoChicken"
+                }
+            ],
+
+            drinks: [
+                {
+                    name: "☕ БЫСТРЫЙ СКАМ",
+                    price: "12 GNC",
+                    composition: "Эспрессо",
+                    legend: "В 2146 году алгоритмический стейблкоин $CAFFE потерял peg после того, как создатель продал весь резерв на один ордер.",
+                    review: "Крепкий и горький, как правда о моём депозите после того дня",
+                    author: "FlashLoanFreddie"
+                },
+                {
+                    name: "💧 РАЗБАВЛЕННЫЙ ПАМП",
+                    price: "12 GNC",
+                    composition: "Американо",
+                    legend: "Проект AquaToken добавлял ликвидность водой, пока пул не стал глубже Марианской впадины.",
+                    review: "Напоминает тот листинг, где цена упала быстрее, чем я успел сказать 'продать'",
+                    author: "DumpDetective"
+                },
+                {
+                    name: "🔄 ДВОЙНОЙ РАЗВОД",
+                    price: "18 GNC",
+                    composition: "Допио",
+                    legend: "Близнецы-разработчики запустили два идентичных проекта с одним контрактом.",
+                    review: "После этого напитка я проверил кошелёк трижды... На всякий случай",
+                    author: "DoubleVisionDAO"
+                },
+                {
+                    name: "📉 ДОЛГИЙ RUG PULL",
+                    price: "18 GNC",
+                    composition: "Лонг Блэк",
+                    legend: "Самый длинный скам в истории — разработчик 10 лет вел блог о проекте, который никогда не запускал.",
+                    review: "Такой же тёмный и бесконечный, как дорога к моим потерянным GNC",
+                    author: "PatienceHunter"
+                },
+                {
+                    name: "🥛 МОЛОЧНЫЙ ПОНЗИ",
+                    price: "19/26 GNC",
+                    composition: "Латте",
+                    legend: "DeFi-протокол обещал доход от виртуальных коров. Инвесторы до сих пор ищут «цифровое молоко».",
+                    review: "Пена такая же воздушная, как токеномика того проекта",
+                    author: "MilkManMark"
+                },
+                {
+                    name: "🌑 МОКО-МАЙНИНГ",
+                    price: "25 GNC",
+                    composition: "Моко",
+                    legend: "В 2147 году CryptoMocha запустила 'шоколадный майнинг' — пользователи 'добывали' какао-бобы через PoW алгоритм. После халвинга сложность возросла так, что для одной чашки нужно было майнить 3 месяца.",
+                    review: "Шоколад такой же горький, как осознание что мой майнинг-оборудование окупится только через 10 лет!",
+                    author: "ChocolateMiner"
+                },
+                {
+                    name: "🌀 РАФ-РЕФОРК",
+                    price: "25 GNC",
+                    composition: "Раф",
+                    legend: "Проект RAF Protocol обещал 'революцию в кофейных финансах' через рефоркинг creme-активов. После того как 90% сливок 'застряли' в мосте между сетями, разработчики заявили что это 'фича для защиты от арбитража'.",
+                    review: "Сливки такие же воздушные, как токеномика RAF! Напомнило тот день, когда я попытался вывести свои staking-награды!",
+                    author: "CreamStaker"
+                },
+                {
+                    name: "⚡ ФЛЭТ-ФОМО",
+                    price: "24 GNC",
+                    composition: "Флэт Уайт",
+                    legend: "FlatWhite Finance создала 'идеально сбалансированный' кофейный протокол с 'плоской кривой доходности'. Инвесторы не заметили как 100% APY превратились в 0.1% после первого же ребаланса.",
+                    review: "Такой же плоский и предсказуемый, как график моего депозита после того 'апдейта'. Но хотя бы вкусно!",
+                    author: "YieldFarmer"
+                },
+                {
+                    name: "🌊 КАПУЧИНО-ПОНЗИ",
+                    price: "17/24 GNC",
+                    composition: "Капучино",
+                    legend: "Cappuccino Capital собирала средства на 'самую большую кофейную плантацию в метавселенной'. Пена на кофе была гуще, чем белая бумага проекта.",
+                    review: "Пена такая же пышная, как обещания основателей! И так же быстро оседает, как цена токена CAPPU после листинга.",
+                    author: "CoffeeInvestor"
+                },
+                {
+                    name: "🤎 КАКАО-КОНТРАКТ",
+                    price: "18/22 GNC",
+                    composition: "Какао",
+                    legend: "CocoaChain обещал отслеживать бобы на блокчейне, но отследил только деньги инвесторов до своего кошелька.",
+                    review: "На вкус как тот момент, когда я понял, что private key — это не просто слова",
+                    author: "BeanCounter"
+                },
+                {
+                    name: "🖤 ГОРЯЧИЙ РУГ ПУЛ",
+                    price: "20/25 GNC",
+                    composition: "Горячий шоколад",
+                    legend: "HotChocToken плавился быстрее, чем успевали написать «HODL».",
+                    review: "Такой же сладкий и обжигающий, как мои убытки по шорт-позиции",
+                    author: "ChocolateSniper"
+                },
+                {
+                    name: "👻 ФАНТОМНЫЙ ЗЕФИР",
+                    price: "— GNC",
+                    composition: "Маршмело (фантомная позиция)",
+                    legend: "MarshmallowYield предлагал 5000% APY за стейкинг зефира. Зефир таял быстрее, чем начислялись проценты.",
+                    review: "Заказал 3 раза — ни разу не принесли. Идеально передаёт дух проекта!",
+                    author: "GhostStaker"
+                }
+            ],
+
+            addons: [
+                {
+                    name: "🥔 ДОПОЛНИТЕЛЬНЫЙ ХЕШРЕЙТ",
+                    price: "13 GNC",
+                    composition: "Картофель фри",
+                    legend: "В 2151 году майнеры-нелегалы выращивали картошку на тепле от ASIC-ферм. Когда регуляторы нагрянули с проверкой, они заявили, что это 'эксперимент по farming 2.0'.",
+                    review: "Картошка такая же золотистая, как мои первые майнинг-награды! Пока не понял, что считала не та сеть",
+                    author: "HashRater"
+                },
+                {
+                    name: "🧀 УМНЫЙ КОНТРАКТ",
+                    price: "15 GNC",
+                    composition: "Сыр",
+                    legend: "Производится по технологии 'CheeseRoll' — 90% сыра 'застряло' в мосте между Ethereum и BSC при миграции на v2.",
+                    review: "Сыр такой же неизменяемый, как тот баг в контракте, что заморозил мои 5000 GNC!",
+                    author: "CodeAuditor"
+                },
+                {
+                    name: "🍄 ИНОПЛАНЕТНЫЙ БИОМ",
+                    price: "15 GNC",
+                    composition: "Грибы обжарка в соусе на выбор",
+                    legend: "Выращены на токсичных отходах заброшенной майнинг-фермы на Церере. Дают 'специфический' эффект, включающий видения зелёных свечей.",
+                    review: "После этих грибов я увидел, как мой портфель вырос на 1000%... Проснулся в камере на Марсе",
+                    author: "TripMaster"
+                },
+                {
+                    name: "🥓 СВИНЬЯ-ВАЛИДАТОР",
+                    price: "15 GNC",
+                    composition: "Бекон жареный",
+                    legend: "В честь PiggyCoin, который обещал '1000% APY через уникальный алгоритм хрю-майнинга', но сгорел за 3 часа.",
+                    review: "Бекон хрустит так громко, что соседи вызвали SEC! 10/10",
+                    author: "BaconTrader"
+                },
+                {
+                    name: "🌶️ ГОРЯЧИЕ КЛЮЧИ",
+                    price: "8 GNC",
+                    composition: "Острый перец",
+                    legend: "Выращен на вулканической ферме, которую продавали как 'геотермальный майнинг'. Инвесторы до сих пор ищут 'горячие ключи' от доступа к прибыли.",
+                    review: "Перец такой же жгучий, как мои приватные ключи после того фишинга!",
+                    author: "KeyLoser2025"
+                },
+                {
+                    name: "🔥 ФУД-ФОБИЯ",
+                    price: "10/15/20 GNC",
+                    composition: "Соус острый",
+                    legend: "Создан FudBusters — проектом, который боролся с FUD, но сам распространял панику через свои токены страха $SCARE.",
+                    review: "Соус такой же острый, как паника в чате перед ликвидацией! Слёзы текут, но я не могу остановиться",
+                    author: "FudMeister"
+                },
+                {
+                    name: "🫙 ЛИКВИДНЫЙ СОУС",
+                    price: "10 GNC",
+                    composition: "Соус фирменный",
+                    legend: "Рецепт утерян при взломе PolySauce Network в 2147 году. Создатели обещают 'восстановить рецепт через форк'.",
+                    review: "Соус такой же нестабильный, как пулы ликвидности! Вчера был густой, сегодня жидкий",
+                    author: "SauceProvider"
+                },
+                {
+                    name: "🧅 СЛЁЗЫ НОДОВ",
+                    price: "7 GNC",
+                    composition: "Лук",
+                    legend: "Добывается на фермах валидаторов, которые не смогли вывести стейкинг-награды из-за бага в контракте версии 3.14.",
+                    review: "Лук такой же горький, как осознание, что твой нод ушёл в slashing из-за интернет-сбоя!",
+                    author: "NodeRunner99"
+                },
+                {
+                    name: "🥩 РЕКИТ ПРОТОКОЛ",
+                    price: "15 GNC",
+                    composition: "Мясо",
+                    legend: "MeatChain был захвачен рейдерами, которые провели hostile takeover и поменяли правила стейкинга.",
+                    review: "Мясо такое же жёсткое, как условия того внезапного ребрендинга!",
+                    author: "MeatLover"
+                },
+                {
+                    name: "💥 ХАРДФОРК",
+                    price: "25 GNC",
+                    composition: "Мясо х2",
+                    legend: "После рейдерского захвата сообщество создало хардфорк DoubleMeat, но 90% пользователей остались на старой цепи.",
+                    review: "Вдвое больше мяса, но вкус тот же! Как тот хардфорк, где ничего не изменилось, кроме названия",
+                    author: "HardForkHunter"
+                }
+            ],
+                 tea: [
+                   {
+                    name: "🩸 КРОВАВЫЙ СТЕЙКИНГ" ,
+                    price: "17 GNC",
+                    composition: "(Красный каркаде)",
+                    legend: "HibiscusDAO обнулился в день халвинга, оставив стейкеров с NFT засохших цветков.",
+                    review: "«Цвет как график моего портфеля после того поста Илона» ",
+                    author: "Устоновщик панелей с андрамеды"
+                },
+             {
+                    name: "🌿ДЕЦЕНТРАЛИЗОВАННЫЙ ЛИСТ " ,
+                    price: "17 GNC",
+                    composition: "(Заварной рассыпной)",
+                    legend: "HibiscusDAO обнулился в день халвинга, оставив стейкеров с NFT засохших цветков.",
+                    review: "«Первый чай, продававшийся через bonding curve. Цена росла пока листья не превратились в пыль.",
+                    author: "Устоновщик панелей с Андромеды"
+                },
+             {
+                    name: "📦 ЦЕНТРАЛИЗОВАННЫЙ РАЗВОД " ,
+                    price: "15 GNC",
+                    composition: "(Пакетированный)",
+                    legend: "Компания продавала «уникальные» чайные пакетики, но все они оказались с одной фабрики.",
+                    review: "«Такой же предсказуемый и скучный, как KYC на каждой бирже» ",
+                    author: "АйклаудТрэйд"
+                }
+                  ],
+                Atea: [
+                {
+                 name : "🍐ГРУШЕВЫЙ ВОРП",
+                 price : "50 GNC",
+                 composition: "Дющесовый чай с нотками корицы и бадьяна",
+                 legend : "Проект PearGate использовал кросс-чейн мост, который «терял» 90% токенов при переходе.",
+                 review : "«Бадьян такой же звёздный, как рейтинг того проекта на CoinMarketCap до дампа!»",
+                 author : "Трэйдер360"
+                },
+                {
+                name :"🍑МЕДОВЫЙ ПРЕСЕЙЛ",
+                price :"50 GNC",
+                composition :"Персик с нотами гвоздики.",
+                legend :"HoneyPot пресейл собирал средства 3 года, а потом команда заявила «мы передумали»",
+                review :"Гвоздика напоминает гвоздь в крышку моего кошелька после того как я заапрувил тот контракт»",
+                author :"СпортоводR6",
+                },
+                {
+                name :"🔵СИНИЙ ЛИСТИНГ",
+                price:"50 GNC",
+                composition:"Цытрусовый сбор с нотками имбиря и звёздной пылью",
+                legend:"TokenListing обещал листинг на топ-бирже за 50 BTC. Биржа отказалась, а токены стали синими.",
+                review:"«Блёстки — это как те синие свечи, что я видел перед ликвидацией»",
+                author:"Lyi Lyi",
+                },
+                {
+                name :"🍰 ЯГОДНЫЙ АНТИСКАМ",
+                price :"50 GNC",
+                composition :"чай со вкусом пирога ягод леса с добовление звёздной пыли",
+                legend :"BerryShield — проект, который якобы «защищал» от скамов, но сам оказался скамом",
+                review :"«Съел печенье и понял — это cookie, которое я принял!»",
+                author :"AntiScamArtist",
+                },
+                {
+                name:"🌲 ЛЕСНОЙ ФАНТОМ",
+                price:"50 GNC",
+                composition:"вкус осеньего леса с тоже звёздной пылбю",
+                legend:"ForestNode — майнинг-проект в лесу, который «испарился» вместе с оборудованием.",
+                review:"«Блёстки такие же фантомные, как доходность того пула!»",
+                author:"Rays",
+                }
+                 ],
+            plates: [
+                  {
+                     name: "🌑 МУН ПЛЭЙТ",
+                    price: "80 GNC",
+                    composition: "Картошка фри, мясо, салат из лука и помидоров с сумаком",
+                    legend: "«MoonPlate» — стейкинг-пул, который обещал отправить инвесторов на луну. Вместо этого отправил их активы на невосстанавливаемый кошелёк.",
+                    review: "Тарелка такая же круглая, как мои убытки после того стейкинга!",
+                    author: "MoonBoy"
+                  }
+                  ]
+          
+                 
+        };
+
+        // Функция для отображения выбранной категории
+        function showCategory(category) {
+            const container = document.getElementById('menu-items');
+            container.innerHTML = '';
+            
+            if (!menuData[category]) return;
+            
+            menuData[category].forEach(item => {
+                const itemHTML = `
+                    <div class="menu-item">
+                        <h3>${item.name}</h3>
+                        <div class="price">${item.price}</div>
+                        <div class="composition">${item.composition}</div>
+                        
+                        <details>
+                            <summary>📖 Легенда блюда</summary>
+                            <p>${item.legend}</p>
+                        </details>
+                        
+                        <details>
+                            <summary>💬 Отзыв скамера</summary>
+                            <div class="review">"${item.review}"</div>
+                            <div class="author">— ${item.author}</div>
+                        </details>
+                                            </div>
+                `;
+                container.innerHTML += itemHTML;
+            });
+        }
+
+        // Обработчики для кнопок категорий
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                showCategory(btn.dataset.category);
+            });
+        });
+
+        // Обработчик для большой кнопки заказа
+        document.getElementById('big-order-btn').addEventListener('click', () => {
+            alert('⚠️ ВНИМАНИЕ! Заказ может быть отменен в любой момент без объяснения причин. Деньги не возвращаются. Вы соглашаетесь с тем, что можете получить пустую тарелку с NFT.');
+        });
+
+        // Обработчики для кнопок добавления в корзину
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('order-btn')) {
+                const itemName = e.target.closest('.menu-item').querySelector('h3').textContent;
+                alert(`🚀 "${itemName}" добавлен в корзину!\n\nПредупреждение: товар может исчезнуть из корзины в любой момент!`);
+            }
+        });
+
+        // Показываем шаурму по умолчанию при загрузке
+        document.addEventListener('DOMContentLoaded', () => {
+            showCategory('shaurma');
+        });
+    </script>
+</body>
+</html>
